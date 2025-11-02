@@ -1,14 +1,24 @@
-// input
-let age =20
-// input
+let gender = "male"
+let selary = 25000
+let age = 19
 
-// backend
-if (age>=55){
-   console.log("Chere dibo gaja");
+if (gender == "male"){
+if (selary >= 25000) {
+if (age >=19){
+console.log("We want to meat You soon")
+}
+else {
+    console.log("Piddi Basay jah");
+    
+}
+}
+else {
+    console.log("fokinnir bacca vag");
+    
+}
 }
 
 else {
-    console.log("Aro Koy Din Gaza Khawa Jabe");
+    console.log("we ar looking for male cantidets");
     
 }
-// backend
