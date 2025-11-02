@@ -1,24 +1,23 @@
-let gender = "male"
-let selary = 25000
-let age = 19
+let email = "sabbi.devr@gmail.com"
+let password = 357753
+let phone = 01537122781
 
-if (gender == "male"){
-if (selary >= 25000) {
-if (age >=19){
-console.log("We want to meat You soon")
+if (email=="sabbi.devr@gmail.com"){
+    if (
+        password == 357753
+    ){
+if (phone == 01537122781){
+    console.log("Ready For Log In")
 }
-else {
-    console.log("Piddi Basay jah");
-    
+else {console.log("Cutiya nijer number ki keu vul lekhe?");
 }
-}
-else {
-    console.log("fokinnir bacca vag");
-    
-}
+    }
+    else{
+        console.log("Password er jay gay haigga disos")
+    }
 }
 
 else {
-    console.log("we ar looking for male cantidets");
+    console.log("Axoda naki gmail vul leksos");
     
 }
